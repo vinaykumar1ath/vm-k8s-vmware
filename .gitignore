@@ -1,0 +1,6 @@
+artifacts/
+builds/
+cloudinit/cidata
+packer-build/packer_cache/
+packer-build/.ssh-private-key
+

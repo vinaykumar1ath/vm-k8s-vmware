@@ -1,0 +1,16 @@
+ssh_key: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGpghJyIcDSE/myLTzTSW96oAUr06btTEzNWWiR4X4+G vm-k8s
+gateway:
+  ip: 10.10.1.111
+  interface: ens34
+nodes:
+  - nodename: node1
+    node_ip: 10.10.1.11
+    interface_name: ens34
+  - nodename: node2
+    node_ip: 10.10.1.12
+    interface_name: ens34
+  - nodename: node3
+    node_ip: 10.10.1.13
+    interface_name: ens34
+network: 10.10.1.0/24
+netmask: 255.255.255.0
